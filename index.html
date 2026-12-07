@@ -1500,6 +1500,29 @@
       }
     }
 
+
+    /* Introduction only: classic Bordeaux, coordinated with the existing Christmas palette. */
+    .intro {
+      background: radial-gradient(ellipse at 50% 0%, #824052 0%, transparent 70%),
+                  linear-gradient(135deg, #682d3d, #502132);
+    }
+    .intro::before,
+    .intro::after {
+      display: none;
+    }
+    .intro .container {
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      backdrop-filter: none;
+    }
+    .intro .eyebrow { color: #e7c68c; }
+    .intro .heading { color: #fff8eb; }
+    .intro .introtext { color: #f5e6c8; }
+    .intro .goldline {
+      background: linear-gradient(90deg, transparent, #cda35c 25%, #f5e6c8 50%, #cda35c 75%, transparent);
+    }
   </style>
 </head>
 
