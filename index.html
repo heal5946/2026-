@@ -1523,6 +1523,46 @@
     .intro .goldline {
       background: linear-gradient(90deg, transparent, #cda35c 25%, #f5e6c8 50%, #cda35c 75%, transparent);
     }
+
+    /* Intro only: gentle falling snow and a few golden twinkling stars. */
+    .intro .winter-effects {
+      position: absolute; inset: 0; overflow: hidden;
+      pointer-events: none; z-index: 1;
+    }
+    .intro .winter-snow {
+      position: absolute; top: -12px; left: var(--x);
+      width: var(--size); height: var(--size); border-radius: 50%;
+      background: #fff8ef; opacity: 0;
+      animation: intro-snowfall var(--duration) linear var(--delay) infinite;
+    }
+    @keyframes intro-snowfall {
+      0% { transform: translate(0, 0); opacity: 0; }
+      10% { opacity: var(--alpha); }
+      85% { opacity: var(--alpha); }
+      100% { transform: translate(var(--drift), var(--fall)); opacity: 0; }
+    }
+    .intro .winter-star {
+      position: absolute; left: var(--x); top: var(--y);
+      width: var(--size); height: var(--size);
+      color: #f4d69b; opacity: .35;
+      filter: drop-shadow(0 0 5px #edc780);
+      animation: intro-twinkle var(--duration) ease-in-out var(--delay) infinite;
+    }
+    .intro .winter-star svg { display: block; width: 100%; height: 100%; fill: currentColor; }
+    @keyframes intro-twinkle {
+      0%, 100% { opacity: .22; transform: scale(.78); }
+      50% { opacity: .85; transform: scale(1.08); }
+    }
+    .intro .winter-effects { container-type: size; }
+    .intro .winter-snow { --fall: 600px; --fall: 115cqh; }
+    @media (max-width: 700px) {
+      .intro .winter-snow:nth-child(3n) { display: none; }
+      .intro .winter-star { opacity: .25; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .intro .winter-snow { display: none; }
+      .intro .winter-star { animation: none; opacity: .35; }
+    }
   </style>
 </head>
 
@@ -1545,6 +1585,47 @@
     </div>
   </section>
   <section class="intro">
+    <div class="winter-effects" aria-hidden="true">
+      <span class="winter-snow" style="--x:37.1%;--size:2.4px;--duration:23.4s;--delay:-4.7s;--alpha:0.31;--drift:-15px"></span>
+      <span class="winter-snow" style="--x:28.2%;--size:2.2px;--duration:21.0s;--delay:-9.2s;--alpha:0.29;--drift:-7px"></span>
+      <span class="winter-snow" style="--x:22.7%;--size:3.4px;--duration:21.5s;--delay:-1.3s;--alpha:0.37;--drift:32px"></span>
+      <span class="winter-snow" style="--x:78.5%;--size:3.1px;--duration:16.6s;--delay:-3.9s;--alpha:0.19;--drift:39px"></span>
+      <span class="winter-snow" style="--x:62.9%;--size:3.3px;--duration:16.8s;--delay:-1.7s;--alpha:0.42;--drift:-34px"></span>
+      <span class="winter-snow" style="--x:74.1%;--size:4.0px;--duration:15.6s;--delay:-9.0s;--alpha:0.34;--drift:-44px"></span>
+      <span class="winter-snow" style="--x:2.0%;--size:2.9px;--duration:21.6s;--delay:-19.5s;--alpha:0.49;--drift:31px"></span>
+      <span class="winter-snow" style="--x:93.8%;--size:2.0px;--duration:16.9s;--delay:-9.2s;--alpha:0.18;--drift:38px"></span>
+      <span class="winter-snow" style="--x:47.5%;--size:3.8px;--duration:22.6s;--delay:-17.0s;--alpha:0.3;--drift:-26px"></span>
+      <span class="winter-snow" style="--x:56.0%;--size:3.2px;--duration:14.2s;--delay:-8.3s;--alpha:0.22;--drift:-30px"></span>
+      <span class="winter-snow" style="--x:59.8%;--size:3.0px;--duration:12.2s;--delay:-1.9s;--alpha:0.3;--drift:3px"></span>
+      <span class="winter-snow" style="--x:73.3%;--size:3.1px;--duration:20.3s;--delay:-0.9s;--alpha:0.2;--drift:-37px"></span>
+      <span class="winter-snow" style="--x:72.5%;--size:3.4px;--duration:12.5s;--delay:-8.9s;--alpha:0.43;--drift:12px"></span>
+      <span class="winter-snow" style="--x:76.0%;--size:1.7px;--duration:13.1s;--delay:-6.6s;--alpha:0.2;--drift:41px"></span>
+      <span class="winter-snow" style="--x:32.1%;--size:4.1px;--duration:13.2s;--delay:-5.7s;--alpha:0.39;--drift:-37px"></span>
+      <span class="winter-snow" style="--x:35.6%;--size:2.9px;--duration:23.6s;--delay:-20.0s;--alpha:0.29;--drift:2px"></span>
+      <span class="winter-snow" style="--x:93.4%;--size:3.3px;--duration:22.0s;--delay:-6.3s;--alpha:0.35;--drift:-16px"></span>
+      <span class="winter-snow" style="--x:31.4%;--size:2.7px;--duration:20.8s;--delay:-10.1s;--alpha:0.35;--drift:-7px"></span>
+      <span class="winter-snow" style="--x:15.7%;--size:3.9px;--duration:18.2s;--delay:-18.2s;--alpha:0.32;--drift:-45px"></span>
+      <span class="winter-snow" style="--x:21.5%;--size:4.0px;--duration:20.4s;--delay:-17.2s;--alpha:0.34;--drift:18px"></span>
+      <span class="winter-snow" style="--x:52.5%;--size:2.3px;--duration:20.9s;--delay:-2.1s;--alpha:0.39;--drift:35px"></span>
+      <span class="winter-snow" style="--x:47.1%;--size:2.4px;--duration:13.5s;--delay:-12.6s;--alpha:0.42;--drift:19px"></span>
+      <span class="winter-snow" style="--x:55.4%;--size:2.3px;--duration:22.5s;--delay:-13.8s;--alpha:0.47;--drift:12px"></span>
+      <span class="winter-snow" style="--x:68.4%;--size:1.7px;--duration:19.4s;--delay:-3.6s;--alpha:0.45;--drift:-12px"></span>
+      <span class="winter-snow" style="--x:16.3%;--size:3.9px;--duration:21.6s;--delay:-15.4s;--alpha:0.44;--drift:-15px"></span>
+      <span class="winter-snow" style="--x:15.0%;--size:3.7px;--duration:23.2s;--delay:-2.4s;--alpha:0.21;--drift:-6px"></span>
+      <span class="winter-snow" style="--x:56.5%;--size:2.2px;--duration:16.9s;--delay:-15.2s;--alpha:0.37;--drift:-23px"></span>
+      <span class="winter-snow" style="--x:14.7%;--size:4.4px;--duration:22.2s;--delay:-1.3s;--alpha:0.38;--drift:41px"></span>
+      <span class="winter-snow" style="--x:15.5%;--size:3.7px;--duration:16.9s;--delay:-11.2s;--alpha:0.3;--drift:20px"></span>
+      <span class="winter-snow" style="--x:15.3%;--size:3.4px;--duration:16.2s;--delay:-14.4s;--alpha:0.35;--drift:-15px"></span>
+      <span class="winter-snow" style="--x:68.0%;--size:2.4px;--duration:22.8s;--delay:-6.7s;--alpha:0.19;--drift:28px"></span>
+      <span class="winter-snow" style="--x:51.8%;--size:4.1px;--duration:13.7s;--delay:-2.0s;--alpha:0.43;--drift:36px"></span>
+      <span class="winter-snow" style="--x:72.9%;--size:1.8px;--duration:20.1s;--delay:-2.6s;--alpha:0.29;--drift:-7px"></span>
+      <span class="winter-snow" style="--x:99.8%;--size:2.3px;--duration:19.9s;--delay:-12.7s;--alpha:0.33;--drift:44px"></span>
+      <span class="winter-star" style="--x:8%;--y:20%;--size:13px;--duration:5.0s;--delay:0.0s"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 0 Q13 10 24 12 Q13 13 12 24 Q11 13 0 12 Q11 10 12 0Z"/></svg></span>
+      <span class="winter-star" style="--x:19%;--y:77%;--size:9px;--duration:5.7s;--delay:-1.3s"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 0 Q13 10 24 12 Q13 13 12 24 Q11 13 0 12 Q11 10 12 0Z"/></svg></span>
+      <span class="winter-star" style="--x:87%;--y:17%;--size:11px;--duration:6.4s;--delay:-2.6s"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 0 Q13 10 24 12 Q13 13 12 24 Q11 13 0 12 Q11 10 12 0Z"/></svg></span>
+      <span class="winter-star" style="--x:94%;--y:68%;--size:15px;--duration:7.1s;--delay:-3.9000000000000004s"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 0 Q13 10 24 12 Q13 13 12 24 Q11 13 0 12 Q11 10 12 0Z"/></svg></span>
+      <span class="winter-star" style="--x:76%;--y:88%;--size:8px;--duration:7.8s;--delay:-5.2s"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 0 Q13 10 24 12 Q13 13 12 24 Q11 13 0 12 Q11 10 12 0Z"/></svg></span>
+    </div>
     <div class="container center">
       <p class="eyebrow">The Magic of Christmas</p>
       <h2 class="heading">クリスマスだけの、贅沢なひととき</h2>
