@@ -1475,6 +1475,104 @@
         filter: drop-shadow(0 20px 25px #170c1d66);
       }
     }
+
+    /* Introduction and special-menu heading: visual differentiation only. */
+    .intro > .container.center {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+      column-gap: clamp(30px, 5vw, 76px);
+      align-items: center;
+      text-align: left;
+      padding: 32px clamp(24px, 4vw, 60px);
+      background: rgba(255, 253, 248, .88);
+      border-left: 3px solid var(--gold);
+    }
+
+    .intro .eyebrow {
+      grid-column: 1;
+      grid-row: 1;
+      margin: 0 0 10px;
+      letter-spacing: .14em;
+    }
+
+    .intro .heading {
+      grid-column: 1;
+      grid-row: 2;
+      margin: 0;
+      font-size: clamp(25px, 3vw, 35px);
+    }
+
+    .intro .goldline {
+      grid-column: 1;
+      grid-row: 3;
+      width: 50px;
+      margin: 20px 0 0;
+    }
+
+    .intro .introtext {
+      grid-column: 2;
+      grid-row: 1 / 4;
+      margin: 0;
+      padding-left: 25px;
+      border-left: 1px solid rgba(205, 163, 92, .45);
+      line-height: 2.4;
+    }
+
+    .menu .menu-header {
+      max-width: 850px;
+      margin-inline: auto;
+      padding: 30px 24px 32px;
+      background: linear-gradient(115deg, #4b243b, #321d32);
+      border: 1px solid #cda35c;
+      outline: 1px solid rgba(205, 163, 92, .5);
+      outline-offset: 5px;
+      box-shadow: 0 12px 25px rgba(77, 40, 51, .10);
+    }
+
+    .menu .menu-header .menu-kicker {
+      color: #f3d59b;
+    }
+
+    .menu .menu-header .menu-title {
+      color: #fff9ed;
+      text-shadow: none;
+    }
+
+    .menu .menu-header .menu-line {
+      margin: 16px auto 20px;
+    }
+
+    .menu .menu-header .menu-subtext {
+      color: #fff4e5;
+      font-weight: 600;
+      text-shadow: none;
+    }
+
+    @media (max-width: 700px) {
+      .intro > .container.center {
+        display: block;
+        padding: 25px 22px;
+      }
+
+      .intro .goldline {
+        margin: 16px 0 20px;
+      }
+
+      .intro .introtext {
+        border-left: 0;
+        padding-left: 0;
+        line-height: 2.2;
+      }
+
+      .menu .menu-header {
+        padding: 24px 14px 26px;
+      }
+
+      .menu .menu-header .menu-subtext {
+        font-size: 13px;
+        line-height: 2.1;
+      }
+    }
   </style>
 </head>
 
