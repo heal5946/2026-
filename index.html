@@ -1563,6 +1563,33 @@
       .intro .winter-snow { display: none; }
       .intro .winter-star { animation: none; opacity: .35; }
     }
+
+    /* Christmas gifts: deep evergreen, coordinated with Bordeaux and gold. */
+    .gifts {
+      background: radial-gradient(ellipse at 18% 10%, #36594a 0%, transparent 65%),
+                  linear-gradient(135deg, #193b32 0%, #102b25 100%);
+    }
+    .gifts .giftcard {
+      background: rgba(10, 35, 28, .68);
+      border-color: rgba(231, 198, 140, .58);
+      box-shadow: 0 15px 30px rgba(5, 24, 18, .24);
+    }
+    .gifts .eyebrow, .gifts .giftcard h3, .gifts .giftcard strong {
+      color: #f5dca5;
+    }
+    /* Closing message: warm champagne gold, with the existing garland. */
+    .end {
+      background: radial-gradient(ellipse at 50% 12%, #fff9ea 0%, transparent 72%),
+                  linear-gradient(135deg, #f1e2c6, #dfc49b);
+      color: #62452e;
+    }
+    .end .container {
+      background: transparent;
+      backdrop-filter: none;
+    }
+    .end h2 { color: #795634; }
+    .end p { color: #62452e; text-shadow: none; }
+    .end .button { box-shadow: 0 8px 20px rgba(102, 69, 35, .18); }
   </style>
 </head>
 
@@ -1570,7 +1597,7 @@
   <header>
     <a class="brand" href="#top">heal</a>
     <nav class="nav">
-      <a href="#menu">SPECIAL MENU</a><a href="#gift">PRESENTS</a><a href="#guide">PLAN GUIDE</a>
+      <a href="#menu">SPECIAL MENU</a><a href="#gift">PRESENTS</a>
     </nav>
   </header>
   <section class="hero" id="top">
@@ -1649,7 +1676,7 @@
         <h2 class="menu-title">クリスマス限定メニュー</h2>
         <div class="menu-line"></div>
         <p class="menu-subtext">
-          プラン未加入のお客様はこちらのセットメニューを下さい。<br />プラン加入のお客様もご利用いただけますが、その他現行の追加施術料金から10%OFFでご利用いただけます。<br />※ 2回目以降からさらにお得になります。
+          プラン未加入のお客様はこちらのセットメニューをご利用ください。<br />プラン加入のお客様もご利用いただけます。また、現行の追加施術料金から10%OFFでご利用いただけます。<br />※ 本イベントは2回目以降のお客様が対象です。
         </p>
       </div>
 
@@ -1685,44 +1712,14 @@
       <div class="giftcards">
         <article class="giftcard">
           <h3>ハイドロフォルテ 4粒プレゼント</h3>
-          <p>イベント対象メニューご利用で、<br /><strong>ハイドロフォルテ 4粒(円相当)</strong>をプレゼント。<br />※プラン未加入の方も対象です。</p>
+          <p><strong>ハイドロフォルテ 4粒</strong>をプレゼント。<br />プラン加入のお客様：ゴッドクリーナー60分の追加利用が対象。<br />プラン未加入のお客様：イベント対象セットメニューのご利用が対象。</p>
         </article>
         <article class="giftcard">
           <h3>期間中の再利用特典</h3>
-          <p>プラン加入のお客様は、イベント期間中に再度追加施術をご利用いただくと<strong>通常の追加施術料金から15% OFF</strong>。<br />プラン未加入のお客様は、再利用で価格から<strong>5% OFF</strong>。</p>
+          <p>プラン加入のお客様は、イベント期間中に再度追加施術をご利用いただくと<strong>通常の追加施術料金から15% OFF</strong>。<br />プラン未加入のお客様は、イベント期間中のゴッドクリーナー再利用で<strong>5% OFF</strong>。</p>
         </article>
       </div>
-      <p class="note">※ 特典は各プランの対象条件に沿って適用されます。プラン加入のお客様はイベント期間中の追加施術の再利用が対象で、通常の追加施術料金から合計15%OFFとなります。プラン未加入のお客様はイベント期間中の再利用が対象です。詳細は店頭でご確認ください。</p>
-    </div>
-  </section>
-  <section class="guide" id="guide">
-    <img alt="" aria-hidden="true" class="image-corner" src="images/christmas-foliage.webp" />
-    <div class="container">
-      <div class="center">
-        <p class="eyebrow">For Our Valued Guests</p>
-        <h2 class="heading">プラン別のご利用案内</h2>
-        <div class="goldline">
-        </div>
-        <p class="introtext">いつも heal をご利用いただいているお客様にも、<br />クリスマスの特典をお楽しみいただけます。</p>
-      </div>
-      <div class="guide-grid">
-        <article class="guide-item">
-          <b>01</b>
-          <h3>吸い放題・セレクトプラン</h3>
-          <p>現行の追加施術料金から<strong>10%OFF</strong>。<br />ゴッドクリーナー60分のご利用で、ハイドロフォルテ4粒をプレゼント。<br />イベント期間中に再度追加施術をご利用いただくと<strong>通常の追加施術料金から15%OFF</strong>。</p>
-        </article>
-        <article class="guide-item">
-          <b>02</b>
-          <h3>マンスリープラン</h3>
-          <p>現行の追加施術料金から<strong>10%OFF</strong>。<br />ゴッドクリーナー60分を追加でご利用いただくと、ハイドロフォルテ4粒をプレゼント。<br />イベント期間中に再度追加施術をご利用いただくと<strong>通常の追加施術料金から15%OFF</strong>。</p>
-        </article>
-        <article class="guide-item">
-          <b>03</b>
-          <h3>プラン未加入のお客様</h3>
-          <p><strong>L&amp;G 30分 5,000円 / 60分 8,000円</strong>をご用意。ハイドロフォルテ4粒プレゼントと、ゴッドクリーナー再利用時の5%OFF特典も対象です。</p>
-        </article>
-      </div>
-      <p class="note" style="color:#655257;text-align:center">※ 本イベントは2回目以降のお客様が対象です。イベント期間・各特典の利用条件などは、サロンでのご案内をご確認ください。</p>
+      <p class="note">※ プラン加入者の再利用割引は通常の追加施術料金から合計15%OFFです。イベント期間・各特典の利用条件などは、サロンでのご案内をご確認ください。</p>
     </div>
   </section>
   <section class="end">
@@ -1765,9 +1762,6 @@
         ['.gifts .gift-figure', 'motion-gift'],
         ['.giftcards .giftcard', 'motion-soft'],
         ['.gifts .note', 'motion-soft'],
-        ['.guide .image-corner', 'motion-right'],
-        ['.guide .center > *', 'motion-soft'],
-        ['.guide-grid .guide-item', 'motion-soft'],
         ['.end .container > *', 'motion-soft'],
         ['.end .end-deco', 'motion-soft']
       ];
